@@ -1,0 +1,37 @@
+
+# LelangMobil.com robots.txt
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://lelangmobil.com/sitemap.xml
+
+# Main Search Engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+# Social Media Crawlers
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+# Block specific directories
+User-agent: *
+Disallow: /admin/
+Disallow: /internal/
+Disallow: /api/
+
+# Allow CSS and JS
+Allow: *.js
+Allow: *.css
